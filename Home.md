@@ -16,4 +16,10 @@ https://www.st.com/resource/en/reference_manual/rm0091-stm32f0x1stm32f0x2stm32f0
 
 # Datasheets
 
+http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
+
 https://www.st.com/resource/en/datasheet/stm32f091rc.pdf
+
+# Board Pinout and Info
+
+https://content.arduino.cc/assets/Pinout-UNOrev3_latest.pdf

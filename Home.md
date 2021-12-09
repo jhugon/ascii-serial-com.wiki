@@ -1,4 +1,4 @@
-## Device Library Links
+# Device Library Links
 
 ### AVR
 
@@ -10,16 +10,16 @@ http://libopencm3.org/docs/latest/html/index.html
 
 https://github.com/libopencm3/libopencm3-examples
 
-# Device Programming Manuals
+## Device Programming Manuals
 
 https://www.st.com/resource/en/reference_manual/rm0091-stm32f0x1stm32f0x2stm32f0x8-advanced-armbased-32bit-mcus-stmicroelectronics.pdf
 
-# Datasheets
+## Datasheets
 
 http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
 
 https://www.st.com/resource/en/datasheet/stm32f091rc.pdf
 
-# Board Pinout and Info
+## Board Pinout and Info
 
 https://content.arduino.cc/assets/Pinout-UNOrev3_latest.pdf

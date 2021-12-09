@@ -23,3 +23,5 @@ https://www.st.com/resource/en/datasheet/stm32f091rc.pdf
 ## Board Pinout and Info
 
 https://content.arduino.cc/assets/Pinout-UNOrev3_latest.pdf
+
+https://www.st.com/resource/en/user_manual/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf

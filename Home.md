@@ -50,7 +50,7 @@
 
 [Arduino Uno R3 pinout](https://content.arduino.cc/assets/Pinout-UNOrev3_latest.pdf)
 
-[Nucleo 64-pin boards pinout and info](https://www.st.com/resource/en/user_manual/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf)
+[Nucleo 64-pin boards pinout and info](https://www.st.com/resource/en/user_manual/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf#page=29)
 
 ## Default Clock Frequencies
 
